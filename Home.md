@@ -1,4 +1,4 @@
-# ![alt](url) **HI welcome to my page By Ajim LOL 
+# ![alt](url) **HI welcome to Essay About World 1 By Ajim LOL 
 ## World War 1, also known as the Great War, began in 1914 and ended in 1918. It was one of the most important and destructive conflicts in modern history. The war involved many countries around the world, but the main fighting took place in Europe. The two major sides were the Allied Powers — which included Britain, France, Russia, and later the United States — and the Central Powers, mainly Germany, Austria-Hungary, and the Ottoman Empire.
 
 The main cause of the war was the growing tension between European countries. There were four key reasons: militarism, alliances, imperialism, and nationalism. Countries were building stronger armies, forming secret alliances, competing for colonies, and believing strongly in national pride. The event that finally triggered the war was the assassination of Archduke Franz Ferdinand of Austria-Hungary in June 1914. This event caused a chain reaction of declarations of war.
